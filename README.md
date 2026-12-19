@@ -1,3 +1,4 @@
 <div align="center"> 
-  <img width="560" height="570" alt="e1e21890a68ae576a2aab4795c21ada6" src="https://github.com/user-attachments/assets/7cad4230-cc0e-4daa-ad42-88f7494ae9d9" />
+ <img width="919" height="919" alt="sillies" src="https://github.com/user-attachments/assets/d982c898-b445-4073-93cc-9f13735a5468" />
+
 </div></div>
