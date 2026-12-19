@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com? 
-   font=Protest+Revolution&pause=1000&color=C38630&center=true&vCenter=true&repeat=true&width=670&lines=YEAH+DIS+IS+A+WIP+PLACE+HOLDER+LOL" alt="Typing SVG" />
- </a>
+<img src="https://readme-typing-svg.demolab.com?font=Edu+VIC+WA+NT+Hand&pause=1000&color=53706B&vCenter=true&repeat=false&width=500&height=46&lines=Yeah+dis+is+a+WIP+place+holder+lol.+" alt="Typing SVG" />
+  </a>
 </p>
